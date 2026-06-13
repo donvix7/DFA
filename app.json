@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a6f3bce5-6c46-46ec-bd12-0681d5db2f35"
+      }
+    },
+    "owner": "donvix"
   }
 }
